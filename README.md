@@ -10,7 +10,7 @@ Code, reconstructed analysis panel, estimation outputs, summary tables, and figu
   - `likelihood_numpy.py`: independent NumPy (non-adaptive 200-node Gauss–Hermite) verification of 10 core continuous-disposition models (`results/numpy_check.log`).
   - `sim.py`: closed-loop and fixed-network simulators (exact published rule-based planners, GraphNet surrogates, capital feasibility rule, dropout/imitation bots, baseline-trained tie-acceptance model).
   - `si_planner_tables.json`: recommendation probability tables transcribed from McKee et al. (2023) Supplementary Tables 7–10.
-  - `run_all.py`: end-to-end estimation, out-of-regime transfer, invariance testing, bootstrap, model recovery, closed-loop simulation, and channel-neutralisation pipeline.
+  - `run_all.py`: end-to-end estimation, out-of-regime transfer, invariance testing, bootstrap, model recovery, closed-loop simulation, and channel-neutralization pipeline.
   - `make_tables.py`: aggregates `results/*.json` and `data/panel.npz` into `tables/*.csv` and `tables/paper_numbers.json`.
   - `make_tokens.py`: generates formatted summary tokens (`tables/tokens.json`) from `tables/`.
   - `make_figures.py`: renders Figs 1–4 and Extended Data Figs 1–4 (PDF/PNG) and panel-level CSVs (`source_data/`).
