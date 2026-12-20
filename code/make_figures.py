@@ -165,11 +165,12 @@ for k, (m, tag, col, mk, lab) in enumerate([('published', 'published', '#b2182b'
 for s, mm, hh in zip(LAB, Hm, Hh): rows.append([s, 'human', 'group mean', mm]); rows.append([s, 'human', 'ci_halfwidth', hh])
 pd.DataFrame(rows, columns=['regime', 'series', 'training', 'final_coop']).to_csv(f'{SD}/Fig2c.csv', index=False)
 ax.set_xticks(range(7)); ax.set_xticklabels([l + (' (surrogate)' if l == 'GraphNet' else '') for l in LAB]); ax.set_ylabel('Final-round cooperation')
-ax.set_ylim(0, 1.18); ax.set_yticks([0, 0.25, 0.5, 0.75, 1.0]); ax.legend(frameon=False, ncol=5, loc='upper left', columnspacing=1.0, handletextpad=0.2)
+ax.axhline(0, color='0.6', lw=0.5, zorder=0)
+ax.set_ylim(-0.08, 1.18); ax.set_yticks([0, 0.25, 0.5, 0.75, 1.0]); ax.legend(frameon=False, ncol=5, loc='upper left', columnspacing=1.0, handletextpad=0.2)
 ax.set_title('Final-round cooperation: human groups vs closed-loop simulation (target regime held out)'); letter(ax, 'c', -0.045, 1.04)
 fig.savefig(f'{FIG}/Fig2.pdf', bbox_inches='tight'); fig.savefig(f'{FIG}/Fig2.png', bbox_inches='tight', dpi=300); plt.close(fig)
 
-# ================================================================== Fig. 3 within-model responses and neutralisation
+# ================================================================== Fig. 3 within-model responses and neutralization
 ff = {r['name']: r for r in load('fits_full') if 'vec' in r}
 boot = [r for r in load('fits_boot') if r.get('name') == 'full' and 'vec' in r]
 zq, wq = np.polynomial.hermite.hermgauss(40); zq = zq * np.sqrt(2); wq = wq / np.sqrt(np.pi)
@@ -335,7 +336,7 @@ for ci, s in enumerate(SHORT):
     ax.imshow(P_[1:], cmap=LinearSegmentedColormap.from_list('b', ['#ffffff', '#1f5aa6']), vmin=0, vmax=0.25, origin='lower', aspect='auto')
     for i in range(1, 5):
         for j in range(5):
-            if Tt[i, j]: ax.text(j, i - 1, str(Tt[i, j]), ha='center', va='center', fontsize=4.2)
+            if Tt[i, j]: ax.text(j, i - 1, str(Tt[i, j]), ha='center', va='center', fontsize=4.2, color='white' if P_[i, j] >= 0.20 else 'k')
             rows.append([LAB[ci], ['1-3', '4-7', '8-11', '12-15'][i - 1], ['<.25', '.25-.5', '.5-.75', '.75-<1', '1'][j], Tt[i, j]])
     ax.set_xticks(range(5)); ax.set_xticklabels(['<.25', '<.5', '<.75', '<1', '1'], fontsize=4.5)
     ax.set_yticks(range(4)); ax.set_yticklabels(['1–3', '4–7', '8–11', '12–15'] if ci == 0 else [], fontsize=5)
