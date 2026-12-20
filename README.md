@@ -13,7 +13,7 @@ Code, reconstructed analysis panel, estimation outputs, summary tables, and figu
   - `run_all.py`: end-to-end estimation, out-of-regime transfer, invariance testing, bootstrap, model recovery, closed-loop simulation, and channel-neutralization pipeline.
   - `make_tables.py`: aggregates `results/*.json` and `data/panel.npz` into `tables/*.csv` and `tables/paper_numbers.json`.
   - `make_tokens.py`: generates formatted summary tokens (`tables/tokens.json`) from `tables/`.
-  - `make_figures.py`: renders Figs 1–4 and Extended Data Figs 1–4 (PDF/PNG) and panel-level CSVs (`source_data/`).
+  - `make_figures.py`: renders `Fig1`–`Fig4` (manuscript Figures 2–5) and `ExtendedDataFig1`–`ExtendedDataFig4` (Extended Data Figs. 1–4) as PDF/PNG alongside panel-level CSVs (`source_data/`).
 - `data/panel.npz`: reconstructed numeric panel (G = 87 groups, T = 15 rounds, N = 16 players; see data dictionary below).
 - `results/`: outputs of every estimation and simulation stage (`*.json`, `payoff_anomalies.csv`, `capital_constrained.csv`, `numpy_check.log`).
 - `tables/`: main and Extended Data summary tables (`*.csv`), `paper_numbers.json`, `tokens.json`, `network_calibration.json`, and `state_support_prev_defectors.json`.
@@ -42,6 +42,8 @@ python code/make_figures.py results tables figures
 ```
 
 `make_figures.py` writes vector PDF and 300-dpi PNG files (`Fig1`–`Fig4`, `ExtendedDataFig1`–`ExtendedDataFig4`) plus `figures/source_data/*.csv`.
+
+**Manuscript figure and table mapping:** In the manuscript, **Figure 1** is the overview graphical abstract; script outputs `Fig1`–`Fig4` (and `source_data/Fig1a.csv`–`Fig4c.csv`) correspond to main manuscript **Figures 2–5**, while `ExtendedDataFig1`–`ExtendedDataFig4` (`source_data/EDFig1a.csv`–`EDFig4.csv`) remain **Extended Data Figs. 1–4**. Quantitative tables in `tables/` correspond to main **Tables 1–3** and **Extended Data Tables 1–6** (the conceptual comparison table is provided as **Supplementary Table 1** in Supplementary Information).
 
 ## Full pipeline from raw OSF data
 
