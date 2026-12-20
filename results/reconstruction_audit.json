@@ -1,0 +1,107 @@
+{
+ "input_sha256": {
+  "baseline_cooperation_data.csv": "0f37df0b399b68c26040a87934af358e8b6baccb46f6178addbc2051c196df85",
+  "baseline_graph_struct_data.csv": "96202bd110e6be780642b5a33d9ebf77ec091dd49a739575baf6d8c9640f4ab0",
+  "evaluation_cooperation_data.csv": "25cb1d934b60e1f03c476fff674a3066d0d89fbafdcb18e701585a6bda5ca6b8",
+  "evaluation_graph_struct_data.csv": "fd25e5f1b63714424d988d34748addf980ad971fc6f9229aec463ab95248fa07",
+  "validation_cooperation_data.csv": "33cc6e254882246286effb7c36603f695c1cf741e5fd28992f1ff725d1a19e97",
+  "validation_graph_struct_data.csv": "6add53314d27325f8f7e8a2acd53905391f413848412db63c25b6f4200386d51"
+ },
+ "n_groups": 87,
+ "unresolved_actions": 0,
+ "n_participants": 1384,
+ "n_human_decisions": 19706,
+ "action_match_choice_vs_edgelog": 0.9998477621029128,
+ "n_action_mismatch": 3,
+ "payoff_match": 0.9973104638181265,
+ "n_payoff_mismatch": 53,
+ "capital_accounting_match": 1.0,
+ "n_infeasible_human": 204,
+ "n_infeasible_human_choosing_C": 0,
+ "infeasible_by_condition": {
+  "Static network": 1,
+  "Random rec.": 16,
+  "Coop. clustering": 6,
+  "GraphNet planner": 0,
+  "Encourag. planner": 6,
+  "Neutral planner": 59,
+  "Max. connectivity": 116
+ },
+ "n_boundary_human": 31,
+ "payoff_anomaly_groups": [
+  {
+   "group": 69,
+   "round": 4,
+   "n_decisions": 13,
+   "boundary_players": [
+    10
+   ],
+   "all_recorded_payoffs_explained": true
+  },
+  {
+   "group": 73,
+   "round": 5,
+   "n_decisions": 13,
+   "boundary_players": [
+    1
+   ],
+   "all_recorded_payoffs_explained": true
+  },
+  {
+   "group": 73,
+   "round": 14,
+   "n_decisions": 11,
+   "boundary_players": [
+    1
+   ],
+   "all_recorded_payoffs_explained": true
+  },
+  {
+   "group": 84,
+   "round": 8,
+   "n_decisions": 16,
+   "boundary_players": [
+    0
+   ],
+   "all_recorded_payoffs_explained": true
+  }
+ ],
+ "action_mismatches": [
+  {
+   "group": 7,
+   "round": 13,
+   "player": 1,
+   "choice": 1,
+   "edgelog": 0,
+   "capital": 0.4,
+   "cost": 0.4
+  },
+  {
+   "group": 7,
+   "round": 14,
+   "player": 1,
+   "choice": 1,
+   "edgelog": 0,
+   "capital": 0.4,
+   "cost": 0.4
+  },
+  {
+   "group": 21,
+   "round": 12,
+   "player": 5,
+   "choice": 1,
+   "edgelog": 0,
+   "capital": 0.5,
+   "cost": 0.5
+  }
+ ],
+ "unrecommended_tie_changes": 0,
+ "acceptance_inference_agreement": 1.0,
+ "acceptance_records": 8251,
+ "n_dec_records": 8251,
+ "dec_records_human_decider": 7833,
+ "bot_node_rounds": 1174,
+ "participants_ever_replaced": 115,
+ "nodes_never_human": 8,
+ "panel_sha256": "9afb17bec84b03622a58ca861fcd32abd040015ea1c55f431805f3d161864e05"
+}

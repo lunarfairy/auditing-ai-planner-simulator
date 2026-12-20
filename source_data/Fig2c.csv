@@ -1,0 +1,43 @@
+regime,series,training,final_coop
+Static,published simulator,published,0.5835234661172153
+Random rec.,published simulator,published,0.7087056089743535
+Clustering,published simulator,published,0.6263163919413894
+GraphNet,published simulator,published,0.803008408258408
+Encouragement,published simulator,published,0.8023658570596028
+Neutral,published simulator,published,0.6963493589743576
+Max. conn.,published simulator,published,0.6435619047619036
+Static,"published spec., lagged",loco,0.6595346382783867
+Random rec.,"published spec., lagged",loco,0.6178133012820486
+Clustering,"published spec., lagged",loco,0.6355343406593381
+GraphNet,"published spec., lagged",loco,0.6962679507992013
+Encouragement,"published spec., lagged",loco,0.7191201257076228
+Neutral,"published spec., lagged",loco,0.5461282509157508
+Max. conn.,"published spec., lagged",loco,0.4112857142857147
+Static,composite,loco,0.5913926053113547
+Random rec.,composite,loco,0.541109294871794
+Clustering,composite,loco,0.590143978937728
+GraphNet,composite,loco,0.6585427281052274
+Encouragement,composite,loco,0.6597071595071575
+Neutral,composite,loco,0.4604247023809524
+Max. conn.,composite,loco,0.3118127976190478
+Static,three types,loco,0.6287224130036627
+Random rec.,three types,loco,0.5711290064102554
+Clustering,three types,loco,0.6456266254578719
+GraphNet,three types,loco,0.646266910173159
+Encouragement,three types,loco,0.6547317682317655
+Neutral,three types,loco,0.4225921474358971
+Max. conn.,three types,loco,0.3218699404761908
+Static,human,group mean,0.421961371961372
+Static,human,ci_halfwidth,0.1615218763927632
+Random rec.,human,group mean,0.5596153846153846
+Random rec.,human,ci_halfwidth,0.15493249898018743
+Clustering,human,group mean,0.6124916749916749
+Clustering,human,ci_halfwidth,0.15193201789138802
+GraphNet,human,group mean,0.7793472553087939
+GraphNet,human,ci_halfwidth,0.08909824781708713
+Encouragement,human,group mean,0.7122633319061891
+Encouragement,human,ci_halfwidth,0.09239884577335106
+Neutral,human,group mean,0.4666666666666667
+Neutral,human,ci_halfwidth,0.15067729986119346
+Max. conn.,human,group mean,0.12534722222222222
+Max. conn.,human,ci_halfwidth,0.1641117739541932

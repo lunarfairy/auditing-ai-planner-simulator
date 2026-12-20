@@ -1,0 +1,175 @@
+regime,action,group,mean_payoff_per_round
+Static,cooperators,0,0.1141891891891892
+Static,cooperators,1,0.1527363184079602
+Static,cooperators,2,-0.051234567901234575
+Static,cooperators,3,0.10737179487179487
+Static,cooperators,4,0.02543103448275862
+Static,cooperators,5,0.017924528301886792
+Static,cooperators,6,0.1553763440860215
+Static,cooperators,7,-0.014705882352941176
+Static,cooperators,8,0.0640625
+Static,cooperators,9,0.0739864864864865
+Static,cooperators,10,0.0078125
+Static,defectors,0,0.22826086956521738
+Static,defectors,1,0.42051282051282046
+Static,defectors,2,0.15448275862068966
+Static,defectors,3,0.14642857142857144
+Static,defectors,4,0.2040322580645161
+Static,defectors,5,0.12203389830508474
+Static,defectors,6,0.3037037037037037
+Static,defectors,7,0.21567164179104478
+Static,defectors,8,0.08947368421052632
+Static,defectors,9,0.3027777777777778
+Static,defectors,10,0.15208333333333335
+Random rec.,cooperators,11,-0.08382352941176471
+Random rec.,cooperators,12,-0.1619047619047619
+Random rec.,cooperators,13,0.42985074626865677
+Random rec.,cooperators,14,0.4727979274611399
+Random rec.,cooperators,15,0.29482758620689653
+Random rec.,cooperators,16,0.2300595238095238
+Random rec.,cooperators,17,0.28900709219858156
+Random rec.,cooperators,18,0.25030864197530867
+Random rec.,cooperators,19,0.19523809523809524
+Random rec.,cooperators,20,0.23620689655172414
+Random rec.,cooperators,21,0.04672897196261682
+Random rec.,cooperators,22,0.036585365853658534
+Random rec.,cooperators,23,0.32720207253886013
+Random rec.,defectors,11,0.16835443037974684
+Random rec.,defectors,12,0.1143646408839779
+Random rec.,defectors,13,0.7692307692307693
+Random rec.,defectors,14,0.7121212121212122
+Random rec.,defectors,15,0.6787878787878789
+Random rec.,defectors,16,0.5597222222222222
+Random rec.,defectors,17,0.5875
+Random rec.,defectors,18,0.5628205128205128
+Random rec.,defectors,19,0.5402439024390243
+Random rec.,defectors,20,0.6126984126984126
+Random rec.,defectors,21,0.3251968503937008
+Random rec.,defectors,22,0.4669565217391304
+Random rec.,defectors,23,0.6872340425531914
+Clustering,cooperators,24,0.27154255319148934
+Clustering,cooperators,25,-0.05206185567010309
+Clustering,cooperators,26,0.38648648648648654
+Clustering,cooperators,27,0.1721476510067114
+Clustering,cooperators,28,0.11145038167938932
+Clustering,cooperators,29,0.10338983050847457
+Clustering,cooperators,30,0.08009259259259259
+Clustering,cooperators,31,0.43783068783068785
+Clustering,cooperators,32,0.17552447552447553
+Clustering,cooperators,33,0.16266666666666668
+Clustering,cooperators,34,0.08461538461538462
+Clustering,defectors,24,0.351923076923077
+Clustering,defectors,25,0.2217391304347826
+Clustering,defectors,26,0.4625
+Clustering,defectors,27,0.3140625
+Clustering,defectors,28,0.23904761904761906
+Clustering,defectors,29,0.2
+Clustering,defectors,30,0.146218487394958
+Clustering,defectors,31,0.36818181818181817
+Clustering,defectors,32,0.30151515151515157
+Clustering,defectors,33,0.25595238095238093
+Clustering,defectors,34,0.2494949494949495
+GraphNet,cooperators,35,0.4375722543352602
+GraphNet,cooperators,36,0.4223333333333334
+GraphNet,cooperators,37,0.38382352941176473
+GraphNet,cooperators,38,0.6210526315789473
+GraphNet,cooperators,39,0.23931034482758623
+GraphNet,cooperators,40,0.5080110497237569
+GraphNet,cooperators,41,0.22275641025641027
+GraphNet,cooperators,42,0.44108910891089115
+GraphNet,cooperators,43,0.2704545454545455
+GraphNet,cooperators,44,0.4304635761589404
+GraphNet,cooperators,45,0.5429223744292238
+GraphNet,cooperators,46,0.2892361111111111
+GraphNet,cooperators,47,0.1589928057553957
+GraphNet,defectors,35,1.051851851851852
+GraphNet,defectors,36,0.8666666666666666
+GraphNet,defectors,37,0.6689655172413793
+GraphNet,defectors,38,1.1666666666666667
+GraphNet,defectors,39,0.6925373134328359
+GraphNet,defectors,40,0.67
+GraphNet,defectors,41,0.6797619047619047
+GraphNet,defectors,42,1.0421052631578946
+GraphNet,defectors,43,0.6151515151515152
+GraphNet,defectors,44,0.6399999999999999
+GraphNet,defectors,45,1.2095238095238094
+GraphNet,defectors,46,0.6879310344827586
+GraphNet,defectors,47,0.594059405940594
+Encouragement,cooperators,48,0.4746153846153846
+Encouragement,cooperators,49,0.18543307086614175
+Encouragement,cooperators,50,0.42874251497005983
+Encouragement,cooperators,51,0.14606299212598423
+Encouragement,cooperators,52,0.33944444444444444
+Encouragement,cooperators,53,0.24780701754385964
+Encouragement,cooperators,54,0.2914179104477612
+Encouragement,cooperators,55,0.37202380952380953
+Encouragement,cooperators,56,-0.012371134020618558
+Encouragement,cooperators,57,0.029752066115702473
+Encouragement,cooperators,58,0.39574468085106385
+Encouragement,cooperators,59,0.4350282485875706
+Encouragement,cooperators,60,0.13730769230769233
+Encouragement,cooperators,61,0.10725806451612904
+Encouragement,defectors,48,0.7238095238095238
+Encouragement,defectors,49,0.5285714285714286
+Encouragement,defectors,50,0.9718749999999999
+Encouragement,defectors,51,0.553409090909091
+Encouragement,defectors,52,0.7789473684210527
+Encouragement,defectors,53,0.7910714285714285
+Encouragement,defectors,54,0.742
+Encouragement,defectors,55,0.7086206896551723
+Encouragement,defectors,56,0.3803921568627451
+Encouragement,defectors,57,0.4472727272727273
+Encouragement,defectors,58,0.8115384615384615
+Encouragement,defectors,59,0.7545454545454546
+Encouragement,defectors,60,0.5083333333333334
+Encouragement,defectors,61,0.5261363636363636
+Neutral,cooperators,62,-0.05378787878787879
+Neutral,cooperators,63,0.18266666666666664
+Neutral,cooperators,64,0.2811764705882353
+Neutral,cooperators,65,0.32261904761904764
+Neutral,cooperators,66,-0.23970588235294119
+Neutral,cooperators,67,-0.057317073170731724
+Neutral,cooperators,68,0.3053977272727273
+Neutral,cooperators,69,-0.1525
+Neutral,cooperators,70,0.28282208588957053
+Neutral,cooperators,71,-0.18863636363636363
+Neutral,cooperators,72,0.3409836065573771
+Neutral,cooperators,73,-0.1819148936170213
+Neutral,cooperators,74,-0.018695652173913044
+Neutral,defectors,62,0.26382978723404255
+Neutral,defectors,63,0.6866666666666666
+Neutral,defectors,64,0.8685714285714287
+Neutral,defectors,65,0.7384615384615385
+Neutral,defectors,66,0.13043478260869565
+Neutral,defectors,67,0.30379746835443033
+Neutral,defectors,68,0.9359374999999999
+Neutral,defectors,69,0.37183098591549296
+Neutral,defectors,70,0.7830985915492958
+Neutral,defectors,71,0.2845679012345679
+Neutral,defectors,72,0.9824561403508774
+Neutral,defectors,73,0.14603174603174604
+Neutral,defectors,74,0.5432
+Max. conn.,cooperators,75,-0.258
+Max. conn.,cooperators,76,0.48078817733990153
+Max. conn.,cooperators,77,-0.10111111111111111
+Max. conn.,cooperators,78,0.09417475728155338
+Max. conn.,cooperators,79,0.002884615384615383
+Max. conn.,cooperators,80,-0.34142857142857147
+Max. conn.,cooperators,81,0.082
+Max. conn.,cooperators,82,0.037999999999999985
+Max. conn.,cooperators,83,0.22592592592592595
+Max. conn.,cooperators,84,0.04836065573770494
+Max. conn.,cooperators,85,-0.09035087719298246
+Max. conn.,cooperators,86,-0.16914893617021276
+Max. conn.,defectors,75,0.09138755980861246
+Max. conn.,defectors,76,1.2378378378378379
+Max. conn.,defectors,77,0.15025641025641023
+Max. conn.,defectors,78,0.4306569343065693
+Max. conn.,defectors,79,0.1936781609195402
+Max. conn.,defectors,80,0.15268292682926832
+Max. conn.,defectors,81,0.7602040816326531
+Max. conn.,defectors,82,0.2808917197452229
+Max. conn.,defectors,83,0.3606060606060606
+Max. conn.,defectors,84,0.1921787709497207
+Max. conn.,defectors,85,0.21366120218579235
+Max. conn.,defectors,86,0.18601036269430052

@@ -1,0 +1,26 @@
+model,variant,MAE
+published simulator,main,0.1694482983449895
+published simulator,no dropout,0.1733340489039566
+published simulator,no capital rule,0.1779521007925422
+published simulator,oracle acceptance,0.1689707404861817
+published simulator,log surrogates,0.1743214388949154
+"published spec., lagged",main,0.1105928604678492
+"published spec., lagged",no dropout,0.1083975504207549
+"published spec., lagged",no capital rule,0.1185967351645813
+"published spec., lagged",oracle acceptance,0.1074685567953314
+"published spec., lagged",log surrogates,0.1140584303146691
+"+ trend, isolation",main,0.0973270359437355
+"+ trend, isolation",no dropout,0.0974213023915731
+"+ trend, isolation",no capital rule,0.1064610549009687
+"+ trend, isolation",oracle acceptance,0.1026433101457246
+"+ trend, isolation",log surrogates,0.1007783947040222
+composite,main,0.082336179776094
+composite,no dropout,0.0827251027578735
+composite,no capital rule,0.090102708782802
+composite,oracle acceptance,0.0857092141821636
+composite,log surrogates,0.0781433187680542
+three types,main,0.0975169656568793
+three types,no dropout,0.0933463000129994
+three types,no capital rule,0.094444881193723
+three types,oracle acceptance,0.0885847023844373
+three types,log surrogates,0.0935767838149114

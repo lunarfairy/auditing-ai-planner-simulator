@@ -1,0 +1,16 @@
+contrast,channel,shapley_gap_reduction,simulated_gap
+GraphNet (surrogate) − static,share (conditional coop.),0.1025680730727607,0.09247411650849036
+GraphNet (surrogate) − static,scale (counts),-0.012923196161476901,0.09247411650849036
+GraphNet (surrogate) − static,network feedback,0.009290705908675131,0.09247411650849036
+GraphNet (surrogate) − static,payoff reinforcement,0.0007248829295700847,0.09247411650849036
+GraphNet (surrogate) − static,own-lag,-0.0033186190545565386,0.09247411650849036
+Encourage- ment (exact) − static,share (conditional coop.),0.1023172298708221,0.09689627143688995
+Encourage- ment (exact) − static,scale (counts),-0.014402485830143787,0.09689627143688995
+Encourage- ment (exact) − static,network feedback,0.009084326142607433,0.09689627143688995
+Encourage- ment (exact) − static,payoff reinforcement,0.0005063975607722575,0.09689627143688995
+Encourage- ment (exact) − static,own-lag,-0.0025450521180206145,0.09689627143688995
+Static − max. conn.,share (conditional coop.),0.05511638507325876,0.30657893772893646
+Static − max. conn.,scale (counts),0.23841538156288034,0.30657893772893646
+Static − max. conn.,network feedback,0.00119409607753359,0.30657893772893646
+Static − max. conn.,payoff reinforcement,0.010694743780525075,0.30657893772893646
+Static − max. conn.,own-lag,-0.001502028197497028,0.30657893772893646

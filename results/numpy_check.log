@@ -1,0 +1,10 @@
+null       reported 7402.321  numpy GH200 7402.260
+selfish    reported 7269.800  numpy GH200 7269.723
+cc         reported 6771.654  numpy GH200 6771.651
+fs         reported 6764.550  numpy GH200 6764.545
+bot        reported 6695.919  numpy GH200 6695.932
+mcc        reported 6765.050  numpy GH200 6765.048
+mcc_fs     reported 6678.093  numpy GH200 6678.099
+mcc_net    reported 6675.709  numpy GH200 6675.709
+mcc_rl     reported 6762.840  numpy GH200 6762.837
+full       reported 6604.693  numpy GH200 6604.693

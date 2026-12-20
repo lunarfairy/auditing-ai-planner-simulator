@@ -1,0 +1,13 @@
+model,mean_abs_prob_difference_regime_vs_pooled
+Cond. coop. (share),0.053831554268777
+MCC + network feedback,0.0665800598348838
+"Pub. + trend, lagged (ref.)",0.0711131861771098
+MCC + scale,0.0735572305542221
+MCC,0.0737559496953993
+Composite,0.0740468595625306
+MCC + unanimity,0.0772676526901155
+MCC + reinforcement,0.0773576928850874
+Inequity aversion,0.0824166205115257
+Payoff imitation,0.0988888253365388
+Disposition only,0.1055708514740223
+Material payoff,0.1144172362064234
