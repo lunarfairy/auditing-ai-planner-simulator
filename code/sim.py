@@ -126,8 +126,8 @@ class Agent:
         self.model, self.K, self.published = model, K, published
         self.base = _strip(model)[1] if model else None
         if self.base == 'bot_contemp':
-            # same-round inputs are unobservable when choices are made; as in the original training
-            # environment, the fitted coefficients are applied to previous-round neighbour choices
+            # same-round inputs are unobservable when choices are made; the fitted coefficients
+            # are applied to observable previous-round neighbour choices in closed-loop simulation
             self.base = 'bot'
         self.p = {k: float(v) for k, v in unpack(model, np.asarray(vec, float), K).items()} if not published else None
         self.rng = rng
